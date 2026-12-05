@@ -31,3 +31,6 @@ Impresos/
 .agents/
 skills-lock.json
 .claude/skills/
+
+# Capturas temporales del navegador de pruebas
+.playwright-mcp/
