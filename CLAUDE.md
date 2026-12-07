@@ -31,6 +31,8 @@ pote carne (web).png
 pote pollo (web).png
 ```
 
+Desde el 06/12/2026 cada una de esas imágenes tiene una versión `.webp` liviana con el mismo nombre. Además, `pote carne (mini).webp` y `pote pollo (mini).webp` son los potes chicos de la portada. `index.html` usa `<picture>`: el navegador carga el WebP, y el PNG queda como respaldo para navegadores viejos. **Tampoco mover los `.webp`.** Si se cambia una foto, hay que regenerar también su WebP. En `srcset`, los espacios y paréntesis del nombre van codificados (`%20`, `%28`, `%29`); si no, el navegador descarta la imagen.
+
 El resto de los HTML son autocontenidos (imágenes en base64) y se pueden mover libremente.
 
 **Fotos del producto (actualizado 16/08/2026).** Los potes de la web y de los 4 impresos salen de la misma tanda: `Recursos/fotos potes/`. Los masters procesados —enderezados, con la tapa balanceada a neutro y el par normalizado por diámetro del cuerpo— están en `Recursos/pote {carne,pollo} (master alta).png`; de ahí se regenera cualquier variante. Los renders 3D viejos (tapa kraft marrón, que **no existe** en el producto real) y las versiones del 12/08 quedaron en `Archivo/reemplazados 16-08-2026/`.
